@@ -18,4 +18,4 @@ Para sua montagem, são necessários os seguintes componentes:
 * Sensor DHT22 (Temperatura e Umidade)
 * 1 LDR
 * 1 Solenoide
-> 1 relay
+* 1 relay (relé)
