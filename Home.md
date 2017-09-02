@@ -1,5 +1,5 @@
 ## Viverino
-### Irrigação Automatizada de Baixo Custo + Central de monitoramento de temperatura e umidade
+### Irrigação Automatizada de Baixo Custo + Central de monitoramento do clima
 
 O "Viverino" é um projeto que parte do princípio do uso de tecnologia como auxiliar no uso eficiente da água associado à geração de dados públicos e abertos.
 
